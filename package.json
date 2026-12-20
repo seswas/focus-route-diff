@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "playwright": "^1.66.1"
+  },
+  "name": "focus-route-diff",
+  "version": "0.1.0",
+  "license": "MIT",
+  "bin": {
+    "focus-route-diff": "cli.mjs"
+  },
+  "scripts": {
+    "demo": "node cli.mjs demo/before.html demo/after.html demo/report.html",
+    "test": "node --test test.mjs"
+  }
+}
